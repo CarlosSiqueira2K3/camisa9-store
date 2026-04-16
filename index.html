@@ -1,40 +1,14 @@
-import React from 'react';
-import HeroSlider from '../components/home/HeroSlider';
-import LeagueMarquee from '../components/home/LeagueMarquee';
-import FeaturedProducts from '../components/home/FeaturedProducts';
-import PromoBanner from '../components/home/PromoBanner';
-
-export default function Home() {
-  return (
-    <div>
-      <HeroSlider />
-      <LeagueMarquee />
-
-      <div className="space-y-16 py-16">
-        <FeaturedProducts title="LANÇAMENTOS" category="lancamentos_2026" />
-        <PromoBanner />
-        <FeaturedProducts title="EUROPEUS" category="europeus" />
-        <FeaturedProducts title="BRASILEIRÃO" category="brasileirao" />
-        <FeaturedProducts title="SELEÇÕES" category="selecoes" />
-
-        {/* Benefits strip */}
-        <section className="px-4 md:px-12 max-w-7xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {[
-              { icon: '📦', title: 'FRETE GRÁTIS', desc: 'Acima de R$ 299' },
-              { icon: '🔄', title: 'COMPRE 3, PAGUE 2', desc: 'Em todo o site' },
-              { icon: '💳', title: 'PARCELE EM ATÉ 12X', desc: 'No cartão de crédito' },
-              { icon: '💰', title: '10% OFF NO PIX', desc: 'Desconto automático' },
-            ].map((b, i) => (
-              <div key={i} className="bg-secondary rounded-sm p-4 md:p-6 text-center">
-                <span className="text-2xl">{b.icon}</span>
-                <p className="font-heading text-sm md:text-base tracking-wider mt-2">{b.title}</p>
-                <p className="text-[10px] md:text-xs font-mono text-muted-foreground mt-1">{b.desc}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-      </div>
-    </div>
-  );
-}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="https://base44.com/logo_v2.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>Base44 APP</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
